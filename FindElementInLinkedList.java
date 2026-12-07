@@ -9,7 +9,7 @@ public class FindElementInLinkedList {
     public static void Display(Node Head){
         Node temp = Head;
         while(temp != null){
-            System.out.println("Found at this index = "+temp.val+" ");
+            System.out.println(temp.val+" ");
             temp = temp.next;
         }
     }
