@@ -26,5 +26,6 @@ public class BaseballGameWithStack {
             sum = sum+st.pop();
         }
         System.out.println("Total Score = "+sum);
+        sc.close();
     }
 }
