@@ -6,8 +6,6 @@ public class CountTheDigitsOfANumber {
         int n = sc.nextInt();
         int count = 0;
         while(n>0){
-            int digit = n%10;
-            System.out.print(digit);
             count++;
             n/=10;
         }
