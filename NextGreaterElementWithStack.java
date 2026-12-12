@@ -23,7 +23,7 @@ public class NextGreaterElementWithStack {
         }
         System.out.println("Next Greater Element : ");
         for(int i=0;i<n;i++){
-            System.out.println(ans[i]+" ");
+            System.out.print(ans[i]+" ");
         }
         sc.close();
     }
