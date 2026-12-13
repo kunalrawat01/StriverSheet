@@ -17,5 +17,6 @@ public class AverageOfArrayElements {
         }
         double avg = (double)sum/count;
         System.out.println(avg);
+        sc.close();
     }
 }
