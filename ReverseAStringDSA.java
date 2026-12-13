@@ -7,7 +7,7 @@ public class ReverseAStringDSA{
         for(int i=str.length()-1;i>=0;i--){
             rev+=str.charAt(i);
         }
-        System.out.println(rev);
+        System.out.print("Reversed String = "+rev);
         sc.close();
     }
 }
