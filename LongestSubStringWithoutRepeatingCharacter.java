@@ -1,7 +1,7 @@
 import java.util.*;
 public class LongestSubStringWithoutRepeatingCharacter {
     public static void main(String[] args) {
-        Scanner sc =new Scanner(System.in);
+        Scanner sc = new Scanner(System.in);
         System.out.println("Enter An String : ");
         String str = sc.nextLine();
         HashMap<Character,Integer> map = new HashMap<>();
