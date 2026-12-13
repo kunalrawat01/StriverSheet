@@ -21,7 +21,7 @@ public class NextGreaterElement {
             set.push(arr[i]);
         }
         for(int i=0;i<n;i++){
-            System.out.println(ans[i]+" ");
+            System.out.print(ans[i]+" ");
         }
         sc.close();
     }
