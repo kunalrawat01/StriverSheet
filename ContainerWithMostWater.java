@@ -11,7 +11,7 @@ public class ContainerWithMostWater {
         while(left < right){
             int water = Math.min(arr[left],arr[right])*(right-left);
             max = Math.max(max,water);
-            if(arr[left] < arr[right]){
+            if(arr[left]<arr[right]){
                 left++;
             }else{
                 right--;
