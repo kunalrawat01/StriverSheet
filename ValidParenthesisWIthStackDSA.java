@@ -15,7 +15,7 @@ public class ValidParenthesisWIthStackDSA {
                         break;
                     }
                     char top = set.pop();
-                if((ch == ')' && top != '(')||(ch == '}'&& top != '{')||(ch == ']'&&top!='[')){
+                    if((ch == ')' && top != '(')||(ch == '}'&& top != '{')||(ch == ']'&&top!='[')){
                     valid = false;
                     break;
                 }
